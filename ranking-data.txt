@@ -3,7 +3,7 @@ Bible Challenge
 Otto, 0
 Enrico, 0
 Miguel, 0
-Isaac, 11
+Isaac, 16
 Guilherme, 0
 Tailla, 0
 Alice, 0
@@ -11,7 +11,7 @@ Thiago, 0
 Liz, 4
 Sofia, 12
 Maria, 0
-Davi Chaves, 2
+Davi Chaves, 7
 Davi Siqueira, 0
 Antonio, 0
 Rafael, 0

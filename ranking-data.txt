@@ -9,9 +9,9 @@ Tailla, 0
 Alice, 0
 Thiago, 0
 Liz, 4
-Sofia, 12
+Sofia, 14
 Maria, 0
-Davi Chaves, 7
+Davi Chaves, 9
 Davi Siqueira, 0
 Antonio, 0
 Rafael, 0

@@ -1,6 +1,6 @@
 Bible Challenge
 
-Otto, 0
+Otto, 1
 Enrico, 0
 Miguel, 0
 Isaac, 16

@@ -1,9 +1,9 @@
 Bible Challenge
 
-Otto, 1
+Otto, 2
 Enrico, 0
 Miguel, 0
-Isaac, 16
+Isaac, 17
 Guilherme, 0
 Tailla, 0
 Alice, 0

@@ -134,7 +134,6 @@ footer{color:var(--claro);font-size:.95rem;margin-top:28px!important}
       $("titulo").textContent = "Quem está no desafio";
       avisar("Ninguém pontuou ainda. O pódio aparece com os primeiros pontos.");
     }
-    return podio.length > 0;
   }
 
   function avisar(texto) { $("aviso").textContent = texto; $("aviso").hidden = false; }
@@ -179,13 +178,16 @@ footer{color:var(--claro);font-size:.95rem;margin-top:28px!important}
     });
   }
 
+  // Toda vez que a página abre ou é atualizada (menos para quem desligou animações no aparelho)
+  if (!matchMedia("(prefers-reduced-motion: reduce)").matches) festa();
+
   (async () => {
     try {
       const r = await fetch(`${ARQUIVO}?t=${Date.now()}`, { cache: "no-store" });
       if (!r.ok) throw new Error(r.status);
       const pessoas = lerTexto(await r.text());
       if (!pessoas.length) return avisar("O ranking ainda não tem participantes.");
-      if (mostrar(pessoas) && !matchMedia("(prefers-reduced-motion: reduce)").matches) festa();
+      mostrar(pessoas);
     } catch (erro) {
       console.error(erro);
       avisar("Não foi possível carregar o ranking. Verifique a internet e abra a página de novo.");
